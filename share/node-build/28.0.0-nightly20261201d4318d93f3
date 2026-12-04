@@ -1,0 +1,9 @@
+binary aix-ppc64 "https://nodejs.org/download/nightly/v28.0.0-nightly20261201d4318d93f3/node-v28.0.0-nightly20261201d4318d93f3-aix-ppc64.tar.gz#cb8ab8ced791c98a8e87463bd463b3c763930929a1b346218b1b4e844b630d49"
+binary darwin-arm64 "https://nodejs.org/download/nightly/v28.0.0-nightly20261201d4318d93f3/node-v28.0.0-nightly20261201d4318d93f3-darwin-arm64.tar.gz#00e36963eb262b014db9b3d794518aef9ced1123781554f3deee104497e289a0"
+binary linux-arm64 "https://nodejs.org/download/nightly/v28.0.0-nightly20261201d4318d93f3/node-v28.0.0-nightly20261201d4318d93f3-linux-arm64.tar.gz#9534ec59d9f14235cbf3966ae5c3fc88ab3b79a51f48170c5dd3d6549e55fc19"
+binary linux-ppc64le "https://nodejs.org/download/nightly/v28.0.0-nightly20261201d4318d93f3/node-v28.0.0-nightly20261201d4318d93f3-linux-ppc64le.tar.gz#e0f329978161a5e43bbdf6317bf1f9ad99c3d6b991cf9c39fd30f1c6063241fb"
+binary linux-s390x "https://nodejs.org/download/nightly/v28.0.0-nightly20261201d4318d93f3/node-v28.0.0-nightly20261201d4318d93f3-linux-s390x.tar.gz#dd7ccf868b43481b82bca0a172e0be6d4fa1ae6106f44da18a8cc5e2468be833"
+binary linux-x64-musl "https://nodejs.org/download/nightly/v28.0.0-nightly20261201d4318d93f3/node-v28.0.0-nightly20261201d4318d93f3-linux-x64-musl.tar.gz#ea1d76c303774f2ed9ec75101f5141dbf918f7ceb793a8feb197e8823f9ff97f"
+binary linux-x64 "https://nodejs.org/download/nightly/v28.0.0-nightly20261201d4318d93f3/node-v28.0.0-nightly20261201d4318d93f3-linux-x64.tar.gz#33f7f7c2604ab8206907dc372736d12f2f296039767cb44bc2b9ee92d246aa7f"
+
+install_package "node-v28.0.0-nightly20261201d4318d93f3" "https://nodejs.org/download/nightly/v28.0.0-nightly20261201d4318d93f3/node-v28.0.0-nightly20261201d4318d93f3.tar.gz#d818c3d81eb60dd95d62c3f8aeb8f8066411c23d5f2697992004e5c59546b137"
