@@ -1,0 +1,6 @@
+echo "This package only contains compiled binaries."
+echo "If no binary matches your platform, source compilation will not be attempted."
+
+binary linux-s390x "https://nodejs.org/download/nightly/v28.0.0-nightly2026120930718d411d/node-v28.0.0-nightly2026120930718d411d-linux-s390x.tar.gz#6a21bcd6c689c1da160eac2bf7d9e1718f0bdfb47ee2dc61928b39b1add8f07e"
+
+install_package "v28.0.0-nightly2026120930718d411d" "https://nodejs.org/download/nightly/v28.0.0-nightly2026120930718d411d/undefined.tar.gz#"
