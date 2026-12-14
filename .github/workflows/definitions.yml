@@ -26,7 +26,9 @@ jobs:
           GIT_COMMITTER_EMAIL: ${{ vars.GHA_BOT_EMAIL }}
 
       - name: cancel if no definitions
-        run: ! git diff -q "$GITHUB_SHA" || gh run cancel "$GITHUB_RUN_ID"
+        run: |
+          ! git diff --name-status --exit-code "$GITHUB_SHA" ||
+          gh run cancel "$GITHUB_RUN_ID"
         env: { GH_TOKEN: "${{ github.token }}" }
 
       - name: gh pr create
