@@ -23,7 +23,6 @@
     "clean": "git clean -f -- share",
     "start": "npm run scrape-definitions",
     "scrape-definitions": "nodenv-update-version-defs --nodejs-pre --nodejs-nightly -d share/node-build/",
-    "commit-definitions": "npm explore @nodenv/node-build-update-defs -- npm run defs:commit --",
     "submit-definitions": "npm explore @nodenv/node-build-update-defs -- npm run defs:submit --",
     "test": "bats ${CI:+--tap} test",
     "posttest": "npm run lint",
@@ -34,7 +33,7 @@
     "postversion": "git push --follow-tags"
   },
   "devDependencies": {
-    "@nodenv/node-build-update-defs": "^4.0.0-0",
+    "@nodenv/node-build-update-defs": "^4.0.0-1",
     "bats": "1",
     "prettier": "3"
   }
