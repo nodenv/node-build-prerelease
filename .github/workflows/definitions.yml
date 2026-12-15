@@ -19,9 +19,7 @@ jobs:
       - run: npm run scrape-definitions
 
       - name: cancel if no definitions
-        run: |
-          git ls-files --others --exclude-standard -- share/node-build | grep . ||
-          gh run cancel "$GITHUB_RUN_ID"
+        run: git ls-files -o share/node-build | grep . || gh run cancel "$GITHUB_RUN_ID"
         env: { GH_TOKEN: "${{ github.token }}" }
 
       - run: npm run submit-definitions -- -a
