@@ -33,7 +33,7 @@
     "postversion": "git push --follow-tags"
   },
   "devDependencies": {
-    "@nodenv/node-build-update-defs": "^4.0.0",
+    "@nodenv/node-build-update-defs": "4",
     "bats": "1",
     "prettier": "3"
   }
