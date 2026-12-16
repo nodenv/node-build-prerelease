@@ -5,8 +5,7 @@ on:
 permissions: {}
 jobs:
   release:
-    permissions: { contents: write, id-token: write }
-    uses: nodenv/.github/.github/workflows/release.yml@8fb314ac34fb898b6c9514b898205fd2e5c4c5aa # v7.4.0
-    with: { publish: false } # publish.yml publishes on release events
+    permissions: { contents: write }
+    uses: nodenv/.github/.github/workflows/release.yml@5018cb5f170cfa8943d175570ad09fbdd0c0ee1f # v8.0.0
     secrets:
       BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
