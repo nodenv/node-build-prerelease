@@ -1,0 +1,9 @@
+binary aix-ppc64 "https://nodejs.org/dist/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-aix-ppc64.tar.gz#49fe64ffde082c4e5cbfdbc897b331c58607a7373f22f350489b108de7c7e4a5"
+binary darwin-arm64 "https://nodejs.org/dist/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-darwin-arm64.tar.gz#5eb3807172b8a2e777d84e73e3329bdce854e8c3ff346bb8cfb728790c3941c1"
+binary linux-arm64 "https://nodejs.org/dist/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-arm64.tar.gz#4b34ea3ab63941b3474e2185ec33e3fa6520ae95ed2920f02e01e5f6c0ae2c4c"
+binary linux-ppc64le "https://nodejs.org/dist/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-ppc64le.tar.gz#879acda8111726395e9ece93b10dec0be955ad3993dd1ac482238e744619f9ae"
+binary linux-s390x "https://nodejs.org/dist/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-s390x.tar.gz#2035d00e5e8db92fd1a3993fcafd98c8b701a53fd0ec2c4a2badcb9d4d5ec8b0"
+binary linux-x64-musl "https://nodejs.org/dist/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-x64-musl.tar.gz#f2c4324fe56d9eab73ee17b908764dfcc0bba63b82c1dd6c30ad2a730280f3fb"
+binary linux-x64 "https://nodejs.org/dist/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0-linux-x64.tar.gz#e8403e4d00eadfbf19551f846a8b72036e025a84dda32ff3e46bbd89fa36b7f8"
+
+install_package "node-v27.0.0-alpha.0.4.0" "https://nodejs.org/dist/v27.0.0-alpha.0.4.0/node-v27.0.0-alpha.0.4.0.tar.gz#04b87c0c4a84076469106c0ff38689f4ea23f86ac64e7902f05c241b7570afca"
