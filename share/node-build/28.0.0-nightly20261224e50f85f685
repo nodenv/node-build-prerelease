@@ -1,0 +1,9 @@
+echo "This package only contains compiled binaries."
+echo "If no binary matches your platform, source compilation will not be attempted."
+
+binary darwin-arm64 "https://nodejs.org/download/nightly/v28.0.0-nightly20261224e50f85f685/node-v28.0.0-nightly20261224e50f85f685-darwin-arm64.tar.gz#42969a2a3cd0aec05d9e4f32ba117992938a478a80c5c1b1208cd8c63ebd8546"
+binary linux-ppc64le "https://nodejs.org/download/nightly/v28.0.0-nightly20261224e50f85f685/node-v28.0.0-nightly20261224e50f85f685-linux-ppc64le.tar.gz#4426d884e4760bd5fac5f060deb224769c63c51a1ad300fc1c12d615d0d0639f"
+binary linux-s390x "https://nodejs.org/download/nightly/v28.0.0-nightly20261224e50f85f685/node-v28.0.0-nightly20261224e50f85f685-linux-s390x.tar.gz#aa89c252348c51edb0de50d62e5a687f014f9a7d8950f9d2ac2bea6af157509f"
+binary linux-x64 "https://nodejs.org/download/nightly/v28.0.0-nightly20261224e50f85f685/node-v28.0.0-nightly20261224e50f85f685-linux-x64.tar.gz#e8d80ec6e5b87b9b19ebb7cd524858986b36bd144739c04dde2b1c5775815524"
+
+install_package "node-v28.0.0-nightly20261224e50f85f685" ""
